@@ -1,3 +1,5 @@
+> **Archived.** This study was later folded into a broader methods study, and this repository is no longer updated. It is kept unchanged as the record that goes with the versions archived on Zenodo.
+
 <h1 align="center">Stall Run-up Equivalence</h1>
 
 <p align="center">

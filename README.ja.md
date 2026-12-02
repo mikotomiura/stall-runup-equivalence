@@ -1,3 +1,5 @@
+> **アーカイブ済み。** この研究は後に、より広い方法の研究へ統合されました。この repo はもう更新しません。Zenodo にアーカイブした版に対応する記録として、そのまま残します。
+
 <h1 align="center">Stall Run-up Equivalence</h1>
 
 <p align="center">
